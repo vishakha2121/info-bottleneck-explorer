@@ -54903,29 +54903,3 @@ dist-ssr/
 .vite/
 
 # ==========================================
-# LOGS & COVERAGE
-# ==========================================
-logs/
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-coverage/
-.coverage
-htmlcov/
-
-# ==========================================
-# OS & EDITOR FILES (Windows/Mac/VS Code)
-# ==========================================
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-*.swp
-*.swo
-# ==========================================
-# PYTHON / BACKEND (FastAPI & PyTorch)
-# ==========================================
-__pycache__/
-*.py[cod]
