@@ -55896,31 +55896,3 @@ yarn-error.log*
 pnpm-debug.log*
 coverage/
 .coverage
-htmlcov/
-
-# ==========================================
-# OS & EDITOR FILES (Windows/Mac/VS Code)
-# ==========================================
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-*.swp
-*.swo
-# ==========================================
-# PYTHON / BACKEND (FastAPI & PyTorch)
-# ==========================================
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
