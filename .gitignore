@@ -53980,28 +53980,3 @@ ENV/
 .env.test.local
 .env.production.local
 
-# ==========================================
-# DATABASE & DATA (Practice DB & ML Data)
-# ==========================================
-*.db
-*.sqlite
-*.sqlite3
-database/ib_analyzer.db
-backend/data/raw/
-backend/data/processed/
-backend/data/checkpoints/
-
-# ==========================================
-# NODE / FRONTEND (React + Vite)
-# ==========================================
-node_modules/
-dist/
-dist-ssr/
-*.local
-.vite/
-
-# ==========================================
-# LOGS & COVERAGE
-# ==========================================
-logs/
-*.log
