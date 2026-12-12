@@ -55143,29 +55143,3 @@ backend/data/checkpoints/
 # ==========================================
 node_modules/
 dist/
-dist-ssr/
-*.local
-.vite/
-
-# ==========================================
-# LOGS & COVERAGE
-# ==========================================
-logs/
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-coverage/
-.coverage
-htmlcov/
-
-# ==========================================
-# OS & EDITOR FILES (Windows/Mac/VS Code)
-# ==========================================
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-*.swp
-*.swo
