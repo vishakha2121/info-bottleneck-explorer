@@ -55111,35 +55111,3 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-
-# Virtual Environments
-venv/
-.venv/
-ENV/
-
-# ==========================================
-# ENVIRONMENT VARIABLES (VERY IMPORTANT)
-# ==========================================
-# Gemini API keys aur DB URL yahan hote hain, isliye ise push MAT karna
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-# ==========================================
-# DATABASE & DATA (Practice DB & ML Data)
-# ==========================================
-*.db
-*.sqlite
-*.sqlite3
-database/ib_analyzer.db
-backend/data/raw/
-backend/data/processed/
-backend/data/checkpoints/
-
-# ==========================================
-# NODE / FRONTEND (React + Vite)
-# ==========================================
-node_modules/
-dist/
